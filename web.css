@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Today's Flooring & Builders | Transforming Spaces</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind to use Inter font and define custom colors if needed -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary-blue': '#1D4ED8', // Tailwind blue-700
+                        'accent-gray': '#4B5563',  // Tailwind gray-600
+                        'light-bg': '#F9FAFB', // Tailwind gray-50
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for professional feel */
+        .hero-bg {
+            background-image: url('https://placehold.co/1920x800/1D4ED8/ffffff?text=PREMIUM+FLOORING+%26+BUILDING');
+            background-size: cover;
+            background-position: center;
+        }
+        .card-shadow {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease-in-out;
+        }
+        .card-shadow:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-white">
+
+    <!-- Header and Navigation -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <nav class="flex items-center justify-between h-20">
+                <!-- Logo/Company Name -->
+                <a href="#home" class="text-2xl font-extrabold text-primary-blue tracking-tight hover:text-blue-800 transition duration-300">
+                    Today's <span class="text-accent-gray">Flooring & Builders</span>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#services" class="text-accent-gray hover:text-primary-blue transition duration-300 font-medium">Services</a>
+                    <a href="#portfolio" class="text-accent-gray hover:text-primary-blue transition duration-300 font-medium">Portfolio</a>
+                    <a href="#about" class="text-accent-gray hover:text-primary-blue transition duration-300 font-medium">About Us</a>
+                    <a href="#contact" class="text-white bg-primary-blue hover:bg-blue-800 px-4 py-2 rounded-lg font-semibold shadow-md transition duration-300">
+                        Get a Quote
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button (Hamburger) -->
+                <button id="mobile-menu-button" class="md:hidden text-primary-blue focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </nav>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg pb-4">
+            <div class="flex flex-col space-y-2 px-4">
+                <a href="#services" class="py-2 text-accent-gray hover:text-primary-blue border-b border-gray-100">Services</a>
+                <a href="#portfolio" class="py-2 text-accent-gray hover:text-primary-blue border-b border-gray-100">Portfolio</a>
+                <a href="#about" class="py-2 text-accent-gray hover:text-primary-blue border-b border-gray-100">About Us</a>
+                <a href="#contact" class="mt-2 text-white bg-primary-blue hover:bg-blue-800 px-4 py-2 rounded-lg font-semibold shadow-md text-center">
+                    Get a Quote
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-bg py-24 md:py-40 flex items-center justify-center text-center">
+            <div class="max-w-4xl px-4 bg-white/90 p-8 rounded-xl shadow-2xl">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-primary-blue mb-4 leading-tight">
+                    Transforming Spaces. <br class="sm:hidden">Building Futures.
+                </h1>
+                <p class="text-xl md:text-2xl text-accent-gray mb-8">
+                    Your trusted partner for premium flooring installation, custom renovations, and quality construction.
+                </p>
+                <a href="#contact" class="inline-block bg-accent-gray text-white text-lg font-bold px-8 py-4 rounded-lg hover:bg-gray-700 transition duration-300 shadow-xl transform hover:scale-105">
+                    Start Your Project Today
+                </a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-16 md:py-24 bg-light-bg">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-primary-blue mb-4">Our Services</h2>
+                <p class="text-xl text-center text-accent-gray mb-12 max-w-2xl mx-auto">
+                    We offer a comprehensive range of services tailored to meet your home and commercial building needs.
+                </p>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Service Card 1: Flooring -->
+                    <div class="bg-white p-6 rounded-xl card-shadow flex flex-col items-center text-center">
+                        <svg class="w-12 h-12 text-primary-blue mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                        <h3 class="text-xl font-semibold text-accent-gray mb-3">Premium Flooring</h3>
+                        <p class="text-gray-600">Expert installation of hardwood, luxury vinyl, tile, and carpet. We ensure a flawless finish for every surface.</p>
+                        <ul class="text-left mt-4 space-y-1 text-sm text-gray-500">
+                            <li><span class="text-primary-blue mr-2">&bull;</span> Hardwood Refinishing</li>
+                            <li><span class="text-primary-blue mr-2">&bull;</span> Tile & Stone Work</li>
+                            <li><span class="text-primary-blue mr-2">&bull;</span> Custom Inlays</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service Card 2: Remodeling -->
+                    <div class="bg-white p-6 rounded-xl card-shadow flex flex-col items-center text-center">
+                        <svg class="w-12 h-12 text-primary-blue mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+                        <h3 class="text-xl font-semibold text-accent-gray mb-3">Full Home Remodeling</h3>
+                        <p class="text-gray-600">Complete kitchen and bathroom renovations, basement finishing, and custom space optimization.</p>
+                        <ul class="text-left mt-4 space-y-1 text-sm text-gray-500">
+                            <li><span class="text-primary-blue mr-2">&bull;</span> Kitchen & Bath</li>
+                            <li><span class="text-primary-blue mr-2">&bull;</span> Basement Build-Outs</li>
+                            <li><span class="text-primary-blue mr-2">&bull;</span> Interior Design Support</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service Card 3: New Construction -->
+                    <div class="bg-white p-6 rounded-xl card-shadow flex flex-col items-center text-center">
+                        <svg class="w-12 h-12 text-primary-blue mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5M9 21h6"></path></svg>
+                        <h3 class="text-xl font-semibold text-accent-gray mb-3">New Construction & Additions</h3>
+                        <p class="text-gray-600">From foundation to finishing, we manage the entire new home build or major home addition process.</p>
+                        <ul class="text-left mt-4 space-y-1 text-sm text-gray-500">
+                            <li><span class="text-primary-blue mr-2">&bull;</span> Ground-up Homes</li>
+                            <li><span class="text-primary-blue mr-2">&bull;</span> Home Additions</li>
+                            <li><span class="text-primary-blue mr-2">&bull;</span> Permitting Assistance</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="py-16 md:py-24">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-primary-blue mb-4">Our Recent Work</h2>
+                <p class="text-xl text-center text-accent-gray mb-12 max-w-2xl mx-auto">
+                    A selection of our latest projects demonstrating quality and attention to detail.
+                </p>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Project 1: Kitchen Remodel -->
+                    <div class="rounded-xl overflow-hidden shadow-lg bg-light-bg transform transition duration-300 hover:shadow-2xl">
+                        <img src="https://placehold.co/600x400/9CA3AF/ffffff?text=Kitchen+Remodel" alt="Modern kitchen remodel" class="w-full h-48 object-cover">
+                        <div class="p-4">
+                            <h4 class="font-semibold text-lg text-primary-blue">Modern Kitchen Renovation</h4>
+                            <p class="text-sm text-gray-600">Completed with custom tile backsplash and hardwood flooring.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Hardwood Installation -->
+                    <div class="rounded-xl overflow-hidden shadow-lg bg-light-bg transform transition duration-300 hover:shadow-2xl">
+                        <img src="https://placehold.co/600x400/9CA3AF/ffffff?text=Hardwood+Flooring" alt="New hardwood floor installation" class="w-full h-48 object-cover">
+                        <div class="p-4">
+                            <h4 class="font-semibold text-lg text-primary-blue">Luxury Hardwood Installation</h4>
+                            <p class="text-sm text-gray-600">Wide-plank oak flooring installed in a residential living room.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Bathroom Tile -->
+                    <div class="rounded-xl overflow-hidden shadow-lg bg-light-bg transform transition duration-300 hover:shadow-2xl">
+                        <img src="https://placehold.co/600x400/9CA3AF/ffffff?text=Bathroom+Tile" alt="Custom bathroom tiling" class="w-full h-48 object-cover">
+                        <div class="p-4">
+                            <h4 class="font-semibold text-lg text-primary-blue">Custom Bathroom & Shower</h4>
+                            <p class="text-sm text-gray-600">Marble-look ceramic tiles and frameless shower installation.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="py-16 md:py-24 bg-primary-blue text-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-4xl mx-auto text-center">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Committed to Quality</h2>
+                    <p class="text-xl mb-6">
+                        Today's Flooring & Builders is founded on the principles of **integrity, craftsmanship, and local service**.
+                    </p>
+                    <p class="text-lg opacity-90">
+                        For over a decade, we've been serving the community, delivering projects that exceed expectations, on time and within budget. We believe that your home is your most important investment, and we treat every job—from a simple floor repair to a complex new build—with the utmost care and professionalism. Choose us for quality you can stand on.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact/CTA Section -->
+        <section id="contact" class="py-16 md:py-24">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-primary-blue mb-4">Ready to Build?</h2>
+                <p class="text-xl text-center text-accent-gray mb-12 max-w-3xl mx-auto">
+                    Contact us today for a free, no-obligation consultation and estimate. Let's discuss how we can bring your vision to life.
+                </p>
+
+                <div class="max-w-2xl mx-auto bg-light-bg p-8 rounded-xl shadow-2xl">
+                    <form action="#" method="POST" onsubmit="event.preventDefault(); showConfirmation()">
+                        <div class="space-y-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
+                                <input type="text" name="name" id="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-primary-blue focus:border-primary-blue transition duration-150">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
+                                <input type="email" name="email" id="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-primary-blue focus:border-primary-blue transition duration-150">
+                            </div>
+                            <div>
+                                <label for="project" class="block text-sm font-medium text-gray-700 mb-1">Project Type</label>
+                                <select id="project" name="project" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-primary-blue focus:border-primary-blue transition duration-150 bg-white">
+                                    <option value="">Select a Service</option>
+                                    <option value="Flooring">Flooring Installation/Repair</option>
+                                    <option value="Remodel">Kitchen/Bath Remodel</option>
+                                    <option value="NewBuild">New Construction/Addition</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Tell us about your project</label>
+                                <textarea id="message" name="message" rows="4" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-primary-blue focus:border-primary-blue transition duration-150"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-primary-blue text-white text-lg font-bold px-6 py-3 rounded-lg hover:bg-blue-800 transition duration-300 shadow-lg transform hover:scale-[1.01]">
+                                Request Free Estimate
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Confirmation Modal (using simple inline structure) -->
+        <div id="confirmation-modal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-[100]">
+            <div class="bg-white p-6 rounded-lg shadow-2xl max-w-sm w-full text-center">
+                <h3 class="text-2xl font-bold text-primary-blue mb-3">Thank You!</h3>
+                <p class="text-gray-700 mb-5">Your request has been sent successfully. We will contact you within 24 hours.</p>
+                <button onclick="closeConfirmation()" class="bg-accent-gray text-white px-4 py-2 rounded-lg hover:bg-gray-700 transition duration-300">Close</button>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-accent-gray text-white py-12">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="flex flex-col md:flex-row justify-center md:justify-between items-center border-b border-gray-700 pb-6 mb-6">
+                <!-- Footer Navigation -->
+                <div class="space-x-4 mb-4 md:mb-0">
+                    <a href="#services" class="hover:text-primary-blue transition duration-300">Services</a>
+                    <a href="#portfolio" class="hover:text-primary-blue transition duration-300">Portfolio</a>
+                    <a href="#about" class="hover:text-primary-blue transition duration-300">About</a>
+                </div>
+
+                <!-- Social Icons Placeholder -->
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-300 hover:text-primary-blue transition duration-300">Facebook</a>
+                    <a href="#" class="text-gray-300 hover:text-primary-blue transition duration-300">Instagram</a>
+                </div>
+            </div>
+            
+            <p class="text-sm text-gray-400">&copy; 2025 Today's Flooring & Builders. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // --- JavaScript for Mobile Menu Toggle ---
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Hide mobile menu after clicking a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+
+
+        // --- JavaScript for Confirmation Modal ---
+        function showConfirmation() {
+            const modal = document.getElementById('confirmation-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            
+            // Optional: Reset the form after submission
+            document.querySelector('#contact form').reset();
+        }
+
+        function closeConfirmation() {
+            const modal = document.getElementById('confirmation-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+    </script>
+
+</body>
+</html>
